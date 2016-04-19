@@ -66,6 +66,3 @@ The following geometry types are **NOT** supported by the spatial relationship o
     * GM_CompositeSolid
  * Multi geometry types:
     * GM_MultiSolid
-
-<br>
-_Back to [GmlGeoX module overview](testproject_dev_modules_gmlgeox)_
