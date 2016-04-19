@@ -360,6 +360,3 @@ let $node2 :=
   * [ggeo:unregisterGmlGeometry](gmlgeox-module-functions-unregisterGmlGeometry)
   * [ggeo:unregisterAllGmlGeometries](gmlgeox-module-functions-unregisterAllGmlGeometries)
   * [ggeo:registeredGmlGeometries](gmlgeox-module-functions-registeredGmlGeometries)
-
-<br>
-_Back to [GmlGeoX module overview](testproject_dev_modules_gmlgeox)_
