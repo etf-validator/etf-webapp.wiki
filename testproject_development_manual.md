@@ -16,7 +16,6 @@ The etf model recognizes the following meta data:
 
 The _etf.TestDomain_ Parameter can be used to group test projects in the _test project overview_ or for filtering test projects by appending __testdomain__ to the HTTP GET query in the _test project overview_:
 
-
 ![testdomain_1](/uploads/610d65b2bd922ae0535097d7b9be7ec8/testdomain_1.png)
 
 ![testdomain_2](/uploads/0ab184806b68b6a5c1650458ffa5d08e/testdomain_2.png)
