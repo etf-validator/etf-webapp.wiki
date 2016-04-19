@@ -30,6 +30,3 @@ import module namespace ggeo = 'de.interactive_instruments.etf.bsxm.GmlGeoX';
   * [ggeo:registerGmlGeometry](gmlgeox-module-functions-registerGmlGeometry)
   * [ggeo:unregisterAllGmlGeometries](gmlgeox-module-functions-unregisterAllGmlGeometries)
   * [ggeo:registeredGmlGeometries](gmlgeox-module-functions-registeredGmlGeometries)
-
-<br>
-_Back to [GmlGeoX module overview](testproject_dev_modules_gmlgeox)_
