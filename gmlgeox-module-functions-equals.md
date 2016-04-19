@@ -48,6 +48,3 @@ let $point3 :=
 ## See Also
 
   * [Geometry types supported by spatial operators](gmlgeox-module-geometry-types-supported-by-spatial-operators)
-
-<br>
-_Back to [GmlGeoX module overview](testproject_dev_modules_gmlgeox)_
