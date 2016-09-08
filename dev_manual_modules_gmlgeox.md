@@ -5,6 +5,7 @@ This module provides a set of geometry processing functions:
 
 * geometry validation:
     * [ggeo:validate](gmlgeox-module-functions-validate)
+    * [ggeo:validateAndReport](gmlgeox-module-functions-validateAndReport)
     * related configuration functions:
         * [ggeo:registeredGmlGeometries](gmlgeox-module-functions-registeredGmlGeometries)
         * [ggeo:registerGmlGeometry](gmlgeox-module-functions-registerGmlGeometry)
