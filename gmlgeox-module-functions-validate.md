@@ -1,6 +1,10 @@
 # ggeo:validate
 _Checks if the GML geometries contained in a node are valid_
 
+NOTE: The difference to the [ggeo:validateAndReport](gmlgeox-module-functions-validateAndReport) method is the type and content of the return value. 
+* ggeo:validate only returns a string with a mask that indicates which tests passed, were skipped, or failed. 
+* ggeo:validateAndReport returns an XML element that also contains such a string, but also contains a boolean specifying if the validation was successfull in general as well as validation messages with further details about errors.
+
 ## Description
 The `ggeo:validate` function supports several geometry validation tasks. 
 
@@ -356,6 +360,7 @@ let $node2 :=
 
 ## See Also
 
+  * [ggeo:validateAndReport](gmlgeox-module-functions-validateAndReport)
   * [ggeo:registerGmlGeometry](gmlgeox-module-functions-registerGmlGeometry)
   * [ggeo:unregisterGmlGeometry](gmlgeox-module-functions-unregisterGmlGeometry)
   * [ggeo:unregisterAllGmlGeometries](gmlgeox-module-functions-unregisterAllGmlGeometries)
