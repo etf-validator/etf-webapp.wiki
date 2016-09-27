@@ -1,7 +1,7 @@
 Welcome to the etf-webapp wiki!
 
 ## User manual
-* [User manual for simplified workflows (ETF 2 Alpha version)](manual_simplified)
+* [User manual for simplified workflows (ETF 2 Alpha version)](User manual for simplified workflows (ETF 2 Alpha version))
 
 ## Development manuals
 * [Manual for developing test projects](dev_manual_testproject)
