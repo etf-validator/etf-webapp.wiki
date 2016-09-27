@@ -1,6 +1,6 @@
-# User manual for simplified workflows (ETF 2 Alpha version)
-
 This manual is intended for testers seeking information on the execution of tests.
+
+## Starting tests
 The landing view shows you the available executable test suites. The metadata of an executable test suite can be shown by clicking on the + plus button.
 
 placeholder
@@ -18,6 +18,8 @@ A view will be opened where the test run can be monitored. The test start and th
 Note: if necessary the test run can be canceled with the Cancel button.
 
 placeholder
+
+## Test report view
 
 The test results are summarized hierarchically in a report. At the top level there are the test suites.
 
@@ -42,6 +44,8 @@ placeholder
 Afterwards additional details like the test query are shown.
 
 placeholder
+
+## Test report overview
 
 By clicking on the back arrow button in the top left corner, all last test reports are shown (also reports from test runs of other users).
 
