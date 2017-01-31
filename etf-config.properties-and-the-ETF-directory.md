@@ -1,3 +1,5 @@
+**Since: ETF-Webapp Version 2.0.0**
+
 The deployment directory, in which the ETF web app is deployed by the web application server, can not be used to store data because it is also deleted, when the ETF web application is undeployed. Therefore a separate ETF data directory is used.
 
 ### The application determines the ETF data directory in the following order:
