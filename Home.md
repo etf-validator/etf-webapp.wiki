@@ -9,6 +9,9 @@ Welcome to the etf-webapp wiki!
 * [Manual for developing BaseX based test projects with geometry validation and geometric checks](dev_manual_modules_gmlgeox)
 * [Manual for ETF component developers](dev_manual)
 
-## Installation
+## Installation and configuration
 * [Docker Hub](https://hub.docker.com/r/iide/etf-webapp/)
 * [Tomcat 8 deployment on Windows7](install_etf_webapp_with_tomcat8_on_windows7)
+
+## Configuration
+* [etf-config.properties and the ETF directory](etf_config_properties_and_etf_dir)
