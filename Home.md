@@ -11,3 +11,4 @@ Welcome to the etf-webapp wiki!
 
 ## Installation
 * [Docker Hub](https://hub.docker.com/r/iide/etf-webapp/)
+* [Tomcat 8 deployment on Windows7](install_etf_webapp_with_tomcat8_on_windows7)
