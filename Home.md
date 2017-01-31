@@ -14,4 +14,4 @@ Welcome to the etf-webapp wiki!
 * [Tomcat 8 deployment on Windows7](install_etf_webapp_with_tomcat8_on_windows7)
 
 ## Configuration
-* [etf-config.properties and the ETF directory](etf_config_properties_and_etf_dir)
+* [etf-config.properties and the ETF directory](etf-config.properties and the ETF directory)
