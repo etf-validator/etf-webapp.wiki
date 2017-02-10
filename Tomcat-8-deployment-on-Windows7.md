@@ -24,5 +24,5 @@ Installation steps:
     </multipart-config>
 ```
 3. The application will start and initially create the ETF directory structure in the directory %ALLUSERSPROFILE% (default: C:\ProgramData). If the environment variables TOMCAT_HOME or CATALINA_HOME are set the etf.log file is stored in **TOMCAT/CATALINA_HOME***\logs\etf.log* otherwise in *%ALLUSERSPROFILE%\etf\logs\etf.log*
-4. Download [Executable Test Suites](Executable Test Suite repositories) and extract the archive into the %ALLUSERSPROFILE%\etf\projects directory. The web application will automatically load the Executable Test Suites after a few seconds.
+4. Download [Executable Test Suites](Executable Test Suite repositories) and extract archives into the %ALLUSERSPROFILE%\etf\projects directory. The web application will automatically load the Executable Test Suites after a few seconds.
 5. The web application can be accessed via [http://localhost:8080/etf-webapp](http://localhost:8080/etf-webapp)
