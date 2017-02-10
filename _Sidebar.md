@@ -1,6 +1,6 @@
 [Home](Home)
 
-User manual
+[User manual](https://github.com/interactive-instruments/etf-webapp/wiki#user-manual)
 * [Simplified workflows](User manual for simplified workflows)
 
 [Installation](https://github.com/interactive-instruments/etf-webapp/wiki#installation-and-configuration)
