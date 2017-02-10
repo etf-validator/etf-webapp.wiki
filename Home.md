@@ -18,3 +18,4 @@ Welcome to the etf-webapp wiki!
 * [Manual for developing schematron based test projects](Manual for developing schematron based test projects)
 * [Manual for developing SoapUI based test projects](Manual for developing SoapUI based test projects)
 * [Manual for ETF component developers](Manual for ETF component developers)
+* [Web API](Web API)
