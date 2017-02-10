@@ -1,4 +1,4 @@
-This manual is intended for Administrators/Developers who install the ETF Web application preview version 2 on Windows 7 in a Tomcat 8 application server.
+This installation guide is intended for Administrators/Developers who install the ETF Web application preview version 2 on Windows 7 in a Tomcat 8 application server.
 
 The ETF Web application preview version 2 is not intended for production environments.
 
