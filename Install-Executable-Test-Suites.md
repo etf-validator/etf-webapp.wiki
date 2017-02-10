@@ -1,0 +1,1 @@
+[Download Executable Test Suites](Executable Test Suite repositories) and extract the contents into the _projects_ folder. ETF will load the Executable Test Suites after a few seconds. 
