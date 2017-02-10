@@ -9,7 +9,7 @@ Welcome to the etf-webapp wiki!
 * [etf-config.properties and the ETF directory](etf-config.properties and the ETF directory)
 * [ETF directory structure](ETF directory structure)
 * [Install Executable Test Suites](Install Executable Test Suites)
-* [List of Executable Test Suites](List of Executable Test Suites)
+* [Executable Test Suite repositories](Executable Test Suite repositories)
 * [Install and update test drivers](Install and update test drivers)
 
 ## Developer manuals
