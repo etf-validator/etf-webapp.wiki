@@ -11,5 +11,3 @@ The deployment directory, in which the ETF web app is deployed by the web applic
 6. If the etf-config.properties file is not found, a template configuration and the default ETF data directory structure will be created in the home subfolder 'etf' on Linux and in the ProgramData folder ( %ALLUSERSPROFILE% ) on Windows.
 
 The configuration file may contain relative paths, starting in the directory of the configuration file.
-
-The used configuration file and directories are logged as information messages in the etf.log file -which is also stored in the ETF data directory- but the messages are also written to the standard output.
