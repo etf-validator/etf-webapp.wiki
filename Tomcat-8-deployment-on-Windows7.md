@@ -13,7 +13,7 @@ JAVA_OPTS="-Dfile.encoding=ISO-8859-1"
 
 Installation steps:
 
-1. Download the [latest ETF-Webapp]() version, using etf-public-releases as user and password.
+1. Download the [latest ETF-Webapp](https://services.interactive-instruments.de/etfdev-af/etf-public-dev/de/interactive_instruments/etf/etf-webapp/2.0.0/etf-webapp-2.0.0.war) version, using etf-public-dev as user and password.
 2. Either copy the etf-webapp.war file to *TOMCAT_INSTALLATION_DIRECTORY\webapps* **OR** deploy the file using the Tomcat manager. If the manager is used, make sure that **max-file-size** and **max-request-size** are set to at least 157286400 (150 Megabytes) in the *TOMCAT_INSTALLATION_DIRECTORY\webapps\manager\WEB-INF\web.xml* file:
 ```xml
     <multipart-config>
