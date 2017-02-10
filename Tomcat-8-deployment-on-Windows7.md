@@ -6,7 +6,10 @@ Prerequisites:
 * Machine with at least 1 GB Ram (8GB are recommended)
 * Java 8 is installed
 * Tomcat 8 installed and configured
-* Tomcat 8 is started with UTF-8 file encoding ( JAVA_OPTS="-Dfile.encoding=ISO-8859-1" )
+* Tomcat 8 is started with UTF-8 file encoding:
+```bash
+JAVA_OPTS="-Dfile.encoding=ISO-8859-1"
+```
 
 Installation steps:
 
