@@ -8,7 +8,7 @@ The API is published as swagger definition on [Swaggerhub](https://app.swaggerhu
 http://your-etf-server/swagger-ui.html
 ```
 
-Simple example for retrieving all installed Executable Test Suites:
+Example for retrieving all installed Executable Test Suites:
 ```
 http://your-etf-server/v2/ExecutablteTestSuites.json
 ```
