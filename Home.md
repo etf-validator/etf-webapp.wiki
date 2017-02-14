@@ -7,7 +7,7 @@ Welcome to the Wiki of the ETF Web Application!
 
 ## Installation and configuration
 * [Docker image](https://hub.docker.com/r/iide/etf-webapp/) ‼️ work in progress ‼️
-* [Tomcat 8 deployment on Windows7](Tomcat 8 deployment on Windows 7)
+* [Tomcat 8 deployment on Windows 7](Tomcat 8 deployment on Windows 7)
 * [etf-config.properties and the ETF directory](etf-config.properties and the ETF directory)
 * [ETF directory structure](ETF directory structure) ‼️ to be added ‼️
 * [Install Executable Test Suites](Install Executable Test Suites)
