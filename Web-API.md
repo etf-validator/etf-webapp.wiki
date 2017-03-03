@@ -119,6 +119,15 @@ http://localhost:8080/v2/TestRuns/EID1dfbed0e-131e-489d-a0a4-712f4259c30a/progre
 ```
 which will return a Progress Object:
 
+```JSON
+{
+  "val": "30",
+  "max": "30",
+  "log": []
+}
 ```
 
+As the val property equals the max property the test run already finished and the HTML report can be fetched by invoking
+```
+http://localhost:8080/v2/TestRuns/EID1dfbed0e-131e-489d-a0a4-712f4259c30a.html
 ```
