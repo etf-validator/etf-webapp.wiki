@@ -62,6 +62,7 @@ The response may look like this (excerpt):
 					...
 				}
 			}
+                }
 ```
 
 To start a new Test Run with test data that are located at http://example.com/test-data a JSON request must be send via POST to the interface:
