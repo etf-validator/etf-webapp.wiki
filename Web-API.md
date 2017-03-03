@@ -41,3 +41,24 @@ The response may look like this (excerpt):
     }
 }
 ```
+
+To start a new Test Run with test data that are located at http://example.com/test-data a JSON request must be send via POST to the interface:
+```
+http://localhost:8080/v2/TestRuns
+```
+The example testRunRequest JSON object may look like this:
+```JSON
+{
+  "arguments": null,
+  "executableTestSuiteIds": "EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c",
+  "label": "Test run on 15:00 - 01.01.2017 with Conformance class INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
+  "testObject": "{ resources= { "data": "http%3A%2F%2Fexample.com%2Ftest-data" } }"
+}
+```
+
+Please note that the URL is encoded. On success a Test Run object will be returned as JSON.
+Example:
+```JSON
+TBD
+```
+ 
