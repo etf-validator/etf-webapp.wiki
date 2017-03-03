@@ -49,14 +49,14 @@ http://localhost:8080/v2/TestRuns
 The example testRunRequest JSON object may look like this:
 ```JSON
 {
-        "label": "Test run on 15:00 - 01.01.2017 with Conformance class INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
-        "executableTestSuiteIds": ["EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c"],
-        "arguments": null,
-	"testObject": {
-		"resources": {
-			"data": "http://example.com/test-data"
-		}
-	}
+    "label": "Test run on 15:00 - 01.01.2017 with Conformance class INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
+    "executableTestSuiteIds": ["EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c"],
+    "arguments": null,
+    "testObject": {
+        "resources": {
+            "data": "http://example.com/test-data"
+        }
+    }
 }
 ```
 
