@@ -62,7 +62,6 @@ The response may look like this (excerpt):
 					...
 				}
 			}
-                }
 ```
 
 To start a new Test Run with test data that are located at http://example.com/test-data a JSON request must be send via POST to the interface:
@@ -89,6 +88,37 @@ The example testRunRequest JSON object may look like this:
 On success a Test Run object will be returned as JSON.
 Example:
 ```JSON
-TBD
+{
+  "EtfItemCollection": {
+    "returnedItems": 1,
+    "ref": "http://localhost:8080/v2/TestRuns/1dfbed0e-131e-489d-a0a4-712f4259c30a.json",
+    "testRuns": {
+      "TestRun": {
+        "id": "EID1dfbed0e-131e-489d-a0a4-712f4259c30a",
+        "label": "Test run on 13:02 - 03.03.2017 with test suite Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
+        "defaultLang": "en",
+        "startTimestamp": "2017-03-03T13:17:30.502+01:00",
+        "testTasks": {
+          "TestTask": [
+            {
+              "id": "EIDe8714e65-d435-458f-9cf8-5f912adde0e3",
+              "parent": {
+                "ref": "EID1dfbed0e-131e-489d-a0a4-712f4259c30a"
+              },
+              "executableTestSuite": {
+                "ref": "EIDe3500038-e37c-4dcf-806c-6bc82d585b3b"
+              },
+              "testObject": {
+                "ref": "EIDeb5c79c8-5be8-4029-83e4-5cf0cde5d33c"
+              },
 ```
  
+The returned ID -in this example EID1dfbed0e-131e-489d-a0a4-712f4259c30a - can then be used to monitor the progress by invoking the interface :
+```
+http://localhost:8080/v2/TestRuns/EID1dfbed0e-131e-489d-a0a4-712f4259c30a/progress
+```
+which will return a Progress Object:
+
+```
+
+```
