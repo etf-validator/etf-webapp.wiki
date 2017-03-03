@@ -27,19 +27,41 @@ http://localhost:8080/v2/ExecutableTestSuites.json
 The response may look like this (excerpt):
 ```JSON
 {
-  "EtfItemCollection": {
-    "returnedItems": 51,
-    "position": 0,
-    "ref": "http://localhost:8080/v2/ExecutableTestSuites.json",
-    "executableTestSuites": {
-      "ExecutableTestSuite": [
-        {
-          "id": "EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c",
-          "remoteResource": "https://github.com/inspire-eu-validation/ets-repository/tree/master/metadata/iso",
-          "label": "Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
-....
-    }
-}
+	"EtfItemCollection": {
+		"returnedItems": 51,
+		"position": 0,
+		"ref": "http://localhost:8080/v2/ExecutableTestSuites.json",
+		"executableTestSuites": {
+			"ExecutableTestSuite": [{
+					"id": "EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c",
+					"remoteResource": "https://github.com/inspire-eu-validation/ets-repository/tree/master/metadata/iso",
+					"label": "Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
+					...
+					"ParameterList": {
+						"name": "ETF Standard Parameters for metadata XML test objects",
+						"parameter": [{
+							"name": "tests_to_execute",
+							"required": false,
+							"defaultValue": ".*",
+							"description": {
+								"ref": "TR.testsToExecute"
+							},
+							"allowedValues": ".*",
+							"type": "string"
+						}, {
+							"name": "files_to_test",
+							"required": true,
+							"defaultValue": ".*",
+							"description": {
+								"ref": "TR.filesToTest"
+							},
+							"allowedValues": ".*",
+							"type": "string"
+						}]
+					},
+					...
+				}
+			}
 ```
 
 To start a new Test Run with test data that are located at http://example.com/test-data a JSON request must be send via POST to the interface:
