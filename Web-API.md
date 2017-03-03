@@ -52,11 +52,16 @@ The example testRunRequest JSON object may look like this:
   "arguments": null,
   "executableTestSuiteIds": "EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c",
   "label": "Test run on 15:00 - 01.01.2017 with Conformance class INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
-  "testObject": "{ resources= { "data": "http%3A%2F%2Fexample.com%2Ftest-data" } }"
+
+	"testObject": {
+		"resources": {
+			"data": "http://example.com/test-data"
+		}
+	}
 }
 ```
 
-Please note that the URL is encoded. On success a Test Run object will be returned as JSON.
+On success a Test Run object will be returned as JSON.
 Example:
 ```JSON
 TBD
