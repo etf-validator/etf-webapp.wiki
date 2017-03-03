@@ -64,6 +64,7 @@ The response may look like this (excerpt):
 			}
 ```
 
+In this example the Executable Test Suite **Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119** with the **EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c** is used.
 To start a new Test Run with test data that are located at http://example.com/test-data a JSON request must be send via POST to the interface:
 ```
 http://localhost:8080/v2/TestRuns
@@ -113,7 +114,7 @@ Example:
               },
 ```
  
-The returned ID -in this example EID1dfbed0e-131e-489d-a0a4-712f4259c30a - can then be used to monitor the progress by invoking the interface :
+The returned ID -in this example **EID1dfbed0e-131e-489d-a0a4-712f4259c30a** - can then be used to monitor the progress by invoking the interface :
 ```
 http://localhost:8080/v2/TestRuns/EID1dfbed0e-131e-489d-a0a4-712f4259c30a/progress
 ```
