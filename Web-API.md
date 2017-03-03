@@ -96,9 +96,9 @@ Example:
     "testRuns": {
       "TestRun": {
         "id": "EID1dfbed0e-131e-489d-a0a4-712f4259c30a",
-        "label": "Test run on 13:02 - 03.03.2017 with test suite Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
+        "label": "Test run on 15:00 - 01.01.2017 with test suite Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
         "defaultLang": "en",
-        "startTimestamp": "2017-03-03T13:17:30.502+01:00",
+        "startTimestamp": "2017-01-01T15:00:00.000+01:00",
         "testTasks": {
           "TestTask": [
             {
