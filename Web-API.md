@@ -1,5 +1,7 @@
 **Since: ETF-Webapp Version 2.0.0**
 
+Please note that ETF version 2 is not released yet and therefore the v2 API may slightly change until the final release.
+
 The ETF Web API v2 is used to retrieve Framework metadata, start/observe/manage tests and retrieve test results.
 
 The API is published as swagger definition on [Swaggerhub](https://app.swaggerhub.com/api/etf/etf/). The ETF web application instance also provides the Swagger web interface which is available at
@@ -10,8 +12,32 @@ http://your-etf-server/swagger-ui.html
 
 Example for retrieving all installed Executable Test Suites:
 ```
-http://your-etf-server/v2/ExecutablteTestSuites.json
+http://your-etf-server/v2/ExecutableTestSuites.json
 ```
-Please see the Swaggerhub definition for more information.
 
-Please note that ETF version 2 is not released yet and therefore the v2 API may slightly change until the final release.
+## Response schema model
+The response model is based on a XML schema. The interactive XML schema documentation is available [here](https://services.interactive-instruments.de/etf/schemadoc/service.html). Since the JSON responses are transformed from the XML, they are also based on this schema.
+
+## Example: starting a Test Run with the API
+First the ID of the Executable Test Suite that shall be used needs to be known. All available Executable Test Suites can be queried by invoking the GET request (replace localhost:8080 with your server address):
+```
+http://localhost:8080/v2/ExecutableTestSuites.json
+```
+
+The response may look like this (excerpt):
+```JSON
+{
+  "EtfItemCollection": {
+    "returnedItems": 51,
+    "position": 0,
+    "ref": "http://localhost:8080/v2/ExecutableTestSuites.json",
+    "executableTestSuites": {
+      "ExecutableTestSuite": [
+        {
+          "id": "EIDec7323d5-d8f0-4cfe-b23a-b826df86d58c",
+          "remoteResource": "https://github.com/inspire-eu-validation/ets-repository/tree/master/metadata/iso",
+          "label": "Conformance class: INSPIRE Profile based on EN ISO 19115 and EN ISO 19119",
+....
+    }
+}
+```
