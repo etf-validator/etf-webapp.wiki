@@ -86,6 +86,14 @@ The example testRunRequest JSON object may look like this:
 }
 ```
 
+Note: if a service is tested, the resource ID needs to be set to 'serviceEndpoint':
+```
+    "testObject": {
+        "resources": {
+            "serviceEndpoint": "http://example.com/service?request=GetCapabilities"
+        }
+    }
+```
 On success a Test Run object will be returned as JSON.
 Example:
 ```JSON
