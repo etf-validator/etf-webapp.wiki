@@ -86,7 +86,7 @@ The example testRunRequest JSON object may look like this:
 }
 ```
 
-Note: if a service is tested, the resource ID needs to be set to 'serviceEndpoint':
+Note: in this example the resource ID needs to be set to **data**, for file based resources is . If a service is tested, the resource ID needs to be set to **serviceEndpoint**:
 ```
     "testObject": {
         "resources": {
@@ -94,6 +94,7 @@ Note: if a service is tested, the resource ID needs to be set to 'serviceEndpoin
         }
     }
 ```
+
 On success a Test Run object will be returned as JSON.
 Example:
 ```JSON
