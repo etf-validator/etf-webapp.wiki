@@ -3,7 +3,7 @@ Welcome to the Wiki of the ETF Web Application!
 ‼️ This is work in progress. The current documentation is incomplete and will change. The documentation is expected to be stable for version 2.0.0 by April/May 2017. ‼️ 
 
 ## User manual
-* [User manual for simplified workflows](User manual for simplified workflows) ‼️ work in progress ‼️ 
+* [User manual for simplified workflows](https://github.com/interactive-instruments/etf-webapp/wiki/User-manual-for-simplified-workflows) ‼️ work in progress ‼️ 
 
 ## Installation and configuration
 * [Docker image](https://hub.docker.com/r/iide/etf-webapp/) ‼️ work in progress ‼️
