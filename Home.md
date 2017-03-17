@@ -7,8 +7,8 @@ Welcome to the Wiki of the ETF Web Application!
 
 ## Installation and configuration
 * [Docker image](https://hub.docker.com/r/iide/etf-webapp/) ‼️ work in progress ‼️
-* [Tomcat 8 deployment on Windows 7](Tomcat 8 deployment on Windows 7)
-* [etf-config.properties and the ETF directory](etf-config.properties and the ETF directory)
+* [Tomcat 8 deployment on Windows 7](https://github.com/interactive-instruments/etf-webapp/wiki/Tomcat-8-deployment-on-Windows-7)
+* [etf-config.properties and the ETF directory](https://github.com/interactive-instruments/etf-webapp/wiki/etf-config.properties-and-the-ETF-directory)
 * [ETF directory structure](ETF directory structure) ‼️ to be added ‼️
 * [Install Executable Test Suites](Install Executable Test Suites)
 * [Executable Test Suite repositories](Executable Test Suite repositories) ‼️ work in progress ‼️
@@ -20,4 +20,4 @@ Welcome to the Wiki of the ETF Web Application!
 * [Manual for developing schematron based test projects](Manual for developing schematron based test projects) ‼️ to be added ‼️
 * [Manual for developing SoapUI based test projects](Manual for developing SoapUI based test projects) ‼️ to be added ‼️
 * [Manual for ETF component developers](Manual for ETF component developers) ‼️ to be added ‼️
-* [Web API](Web API) ‼️ work in progress ‼️
+* [Web API](https://github.com/interactive-instruments/etf-webapp/wiki/Web-API) ‼️ work in progress ‼️
