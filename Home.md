@@ -11,7 +11,7 @@ Welcome to the Wiki of the ETF Web Application!
 * [etf-config.properties and the ETF directory](https://github.com/interactive-instruments/etf-webapp/wiki/etf-config.properties-and-the-ETF-directory)
 * [ETF directory structure](ETF directory structure) ‼️ to be added ‼️
 * [Install Executable Test Suites](Install Executable Test Suites)
-* [Executable Test Suite repositories](Executable Test Suite repositories) ‼️ work in progress ‼️
+* [Executable Test Suite repositories](https://github.com/interactive-instruments/etf-webapp/wiki/Executable-Test-Suite-repositories) ‼️ work in progress ‼️
 * [Install and update test drivers](Install and update test drivers) ‼️ to be added ‼️
 
 ## Developer manuals
