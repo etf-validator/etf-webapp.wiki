@@ -1,3 +1,3 @@
-## ETF version 2:
+## Official ETF repositories for ETF version 2:
 
 * [INSPIRE ETS-repository](https://github.com/inspire-eu-validation/ets-repository) - [Download ZIP](https://github.com/inspire-eu-validation/ets-repository/archive/master.zip)
