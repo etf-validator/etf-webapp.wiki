@@ -42,6 +42,7 @@ set JAVA_OPTS=-Dfile.encoding=UTF-8 -Djavax.servlet.request.encoding=UTF-8
       <file-size-threshold>0</file-size-threshold>
     </multipart-config>
 ```
-4. The application will start and initially create the ETF directory structure in the directory %ALLUSERSPROFILE% (default: C:\ProgramData). If the environment variables TOMCAT_HOME or CATALINA_HOME are set the etf.log file is stored in **TOMCAT/CATALINA_HOME***\logs\etf.log* otherwise in *%ALLUSERSPROFILE%\etf\logs\etf.log*
-5. Download [Executable Test Suites](https://github.com/interactive-instruments/etf-webapp/wiki/Executable-Test-Suite-repositories) and extract archives into the %ALLUSERSPROFILE%\etf\projects directory. The web application will automatically load the Executable Test Suites after a few seconds.
-6. The web application can be accessed via [http://localhost:8080/etf-webapp](http://localhost:8080/etf-webapp)
+4. The application will start and initially create the ETF directory structure in the directory %ALLUSERSPROFILE% (default: C:\ProgramData). If the environment variables TOMCAT_HOME or CATALINA_HOME are set the etf.log file is stored in *TOMCAT or CATALINA_HOME\logs\etf.log* otherwise in *%ALLUSERSPROFILE%\etf\logs\etf.log*
+5. Download the [latest GmlGeoX library](https://services.interactive-instruments.de/etfdev-af/etf-public-dev/de/interactive_instruments/etf/bsxm/etf-gmlgeox/1.1.0/etf-gmlgeox-1.1.0.jar). Rename the downloaded file to GmlGeoX.jar (note the the file name is case-sensitive!). Afterwards copy the file to *%ALLUSERSPROFILE%\de\interactive_instruments\etf\bsxm*.
+6. Download [Executable Test Suites](https://github.com/interactive-instruments/etf-webapp/wiki/Executable-Test-Suite-repositories) and extract archives into the %ALLUSERSPROFILE%\etf\projects directory. The web application will automatically load the Executable Test Suites after a few seconds.
+7. The web application can be accessed via [http://localhost:8080/etf-webapp](http://localhost:8080/etf-webapp)
